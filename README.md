@@ -160,8 +160,7 @@ models/shape_predictor_68_face_landmarks.dat
 ## Author
 
 Gaurav Jain
-VIT Bhopal
-
+23BAI10053
 ---
 
 ## Conclusion
